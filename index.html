@@ -564,7 +564,7 @@ body.dato-unlocked .lock-ico{display:none!important}
         <div class="section-head">
           <div class="section-no">03 / Watch & Learn</div>
           <h2 class="section-title" id="watch-title">YOU<span class="outline">TUBE</span></h2>
-          <p class="section-intro">不只是頻道連結：每個系列都是一種可以直接投影、跟著玩，或帶回課堂改造的音樂活動。https://canva.link/5mxvv4j3ot57mve</p>
+          <p class="section-intro">不只是頻道連結：每個系列都是一種可以直接投影、跟著玩，或帶回課堂改造的音樂活動。</p>
         </div>
         <div class="youtube-feature">
           <a class="datoe-story" href="datoe/" aria-label="閱讀 DATOE. YouTube 頻道品牌故事">
@@ -738,7 +738,8 @@ body.dato-unlocked .lock-ico{display:none!important}
     'beattrain':'17',
     'paintinair':'20',
     'drawnfight':'22',
-    'giveme5':'23'
+    'giveme5':'23',
+    'rollerdoremi':'25'
   };
   const slugOf=href=>{try{return new URL(href,location.href).pathname.split('/').filter(Boolean)[0]||''}catch(e){return ''}};
   const bd=document.getElementById('lockBd'),form=document.getElementById('lockForm'),inp=document.getElementById('lockInput'),err=document.getElementById('lockErr');
@@ -755,9 +756,10 @@ body.dato-unlocked .lock-ico{display:none!important}
     const a=e.target.closest&&e.target.closest('a[href]');
     if(!a)return;
     const slug=slugOf(a.getAttribute('href'));
-    if(SLUG_TO_CODE[slug]){
+    const sKey = (slug||'').toLowerCase();
+    if(SLUG_TO_CODE[sKey]){
       e.preventDefault(); e.stopImmediatePropagation();
-      ask(a.href, SLUG_TO_CODE[slug]);
+      ask(a.href, SLUG_TO_CODE[sKey]);
     }
   },true);
   form.addEventListener('submit',e=>{

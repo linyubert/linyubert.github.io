@@ -204,7 +204,7 @@ body.dato-unlocked .lock-ico{display:none!important}
 <script>
 // ===== 上課鎖：要鎖的作品編號（改這裡即可增減）=====
 const DatoLock=(()=>{
-  const LOCKED=new Set(['001','007','008','013','017','020','022','023']);
+  const LOCKED=new Set(['001','007','008','013','017','020','022','023','025']);
   const bd=document.getElementById('lockBd'),form=document.getElementById('lockForm'),inp=document.getElementById('lockInput'),err=document.getElementById('lockErr');
   let pendingUrl=null, pendingCode=null;
   const isOpen=()=>bd.classList.contains('on');
@@ -594,6 +594,21 @@ const DATA = [
     "desc": "誰是視譜神手？看五線譜音符，比快也比準射破對應唱名氣球！支援單人手感暖身與雙人同機刺激競速，可自由切換英、中、注音三種唱名顯示與自訂音域難度，看誰先達標獲勝！",
     "mode": "鍵盤雙人對戰（P1: A S D F / P2: J K L ;）或滑鼠、觸控點擊氣球",
     "tags": ["五線譜視譜", "雙人競速", "唱名注音轉換"]
+  },
+  // ==========================================
+  // 025 音階雲霄飛車
+  // ==========================================
+  {
+    "code": "025",
+    "short": "音階雲霄飛車",
+    "en": "Roller Doremi",
+    "title": "音階雲霄飛車 Roller Doremi",
+    "kind": "PITCH CONTOUR / DRAWING",
+    "url": "https://datomusiclab.dpdns.org/Rollerdoremi/",
+    "img": "assets/thumbs/025-rollerdoremi.jpg",
+    "desc": "一筆畫出你的音階雲霄飛車！往上畫上行、往下畫下行，畫出的起伏軌道就是雲霄飛車衝刺路線，高度直覺對應音高高低。畫完立刻出發搭乘，感受旋律線條與音高變化的飛馳樂趣！",
+    "mode": "滑鼠 / 觸控手繪自由畫線 · 完工即刻搭乘體驗",
+    "tags": ["旋律線", "音高輪廓", "直覺手繪"]
   }
 ];
 (()=>{

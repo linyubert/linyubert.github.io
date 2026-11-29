@@ -126,7 +126,7 @@ body.dato-unlocked .lock-ico{display:none!important}
 <script>
 // ===== 上課鎖：要鎖的作品編號（改這裡即可增減）=====
 const DatoLock=(()=>{
-  const LOCKED=new Set(['001','007','008','013','017','020','022','023']);
+  const LOCKED=new Set(['001','007','008','013','017','020','022','023','025']);
   const bd=document.getElementById('lockBd'),form=document.getElementById('lockForm'),inp=document.getElementById('lockInput'),err=document.getElementById('lockErr');
   let pendingUrl=null, pendingCode=null;
   const isOpen=()=>bd.classList.contains('on');
@@ -638,6 +638,26 @@ const LESSONS = {
       "綜合活動（10 分鐘）：針對常失分或容易看錯的加線音（如高音 Do、Re）進行全班齊讀與視唱回顧。"
     ],
     "equip": "教室觸控大屏或電腦、實體鍵盤（雙人對戰最佳）。"
+  },
+
+  // ==========================================
+  // 025 音階雲霄飛車
+  // ==========================================
+  "025": {
+    "grade": "國小全學年（一～六年級皆宜）",
+    "time": "1 節課（40 分鐘）",
+    "core": "旋律線 · 音高輪廓 · 直覺手繪",
+    "goals": [
+      "能理解「視覺軌道高度」與「聽覺音高高低」的直覺對應（往上畫音變高、往下畫音變低）。",
+      "能透過手繪自由創作雲霄飛車旋律軌道，體驗上行、下行與跳進的音高輪廓變化。",
+      "能在搭乘飛車的動態視聽回饋中，提升對旋律走向的敏銳度與聆聽興趣。"
+    ],
+    "steps": [
+      "引起動機（5 分鐘）：展示《音階雲霄飛車》手繪軌道與搭乘動畫，引導學生思考「軌道高低」與「聲音高低」的關係。",
+      "發展活動（25 分鐘）：學生輪流在觸控大屏或平板上自由揮毫畫出一段雲霄飛車軌道，並帶領全班一同「試乘」，邊聽邊用手在空中跟隨飛車比劃旋律線條。",
+      "綜合活動（10 分鐘）：挑選幾幅特定走向的軌道（如階梯爬升、急墜俯衝、起伏波浪），請學生用唱名或聲音模仿出該軌道的旋律線條。"
+    ],
+    "equip": "教室大屏或平板（支援觸控手繪佳）、音響設備。"
   }
 };
 
@@ -665,7 +685,8 @@ const DATA = [
   {"code":"021","short":"蘋果五線譜","en":"Apple Picking","kind":"SIGHT READING / PLAYABLE","url":"https://datomusiclab.dpdns.org/applepick/","img":"assets/thumbs/021-applepick.jpg"},
   {"code":"022","short":"塗鴉音符劍豪","en":"Drawn Fight","kind":"NOTATION / 3D ACTION","url":"https://datomusiclab.dpdns.org/drawnfight/","img":"assets/thumbs/022-drawnfight.jpg"},
   {"code":"023","short":"馬拉松擊掌","en":"Give me five!","kind":"RHYTHM / PLAYABLE","url":"https://datomusiclab.dpdns.org/giveme5/","img":"assets/thumbs/023-giveme5.jpg"},
-  {"code":"024","short":"音符氣球大亂鬥","en":"Note Shot","kind":"SIGHT READING / VERSUS","url":"https://datomusiclab.dpdns.org/noteshot/","img":"assets/thumbs/024-noteshot.jpg"}
+  {"code":"024","short":"音符氣球大亂鬥","en":"Note Shot","kind":"SIGHT READING / VERSUS","url":"https://datomusiclab.dpdns.org/noteshot/","img":"assets/thumbs/024-noteshot.jpg"},
+  {"code":"025","short":"音階雲霄飛車","en":"Roller Doremi","kind":"PITCH CONTOUR / DRAWING","url":"https://datomusiclab.dpdns.org/Rollerdoremi/","img":"assets/thumbs/025-rollerdoremi.jpg"}
 ];
 const params=new URLSearchParams(location.search);
 const code=params.get('code')||'001';
